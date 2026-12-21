@@ -1,0 +1,6 @@
+
+.portfolio-demo-banner {display:flex;flex-wrap:wrap;gap:.65rem 1rem;align-items:center;justify-content:center;background:#102a43;color:#e6f2fa;padding:10px 16px;font:500 13px/1.5 system-ui,sans-serif;border-bottom:1px solid #3273a5;position:relative;z-index:50}
+.portfolio-demo-banner strong{color:white;font-weight:700}
+.portfolio-demo-banner a{color:#d5ebff;text-decoration:underline}
+button[data-demo-disabled="true"] {opacity:.5!important;cursor:not-allowed!important;}
+@media (max-width:640px){.portfolio-demo-banner{font-size:12px;justify-content:flex-start}.portfolio-demo-banner span{flex-basis:100%}}

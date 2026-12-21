@@ -1,0 +1,162 @@
+/* =========================
+   STOCK MANAGEMENT PAGE
+========================= */
+
+.stock-page-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.stock-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stock-page-header h1 {
+    margin: 0 0 8px;
+    color: #00f0ff;
+}
+
+.stock-page-header p {
+    margin: 0;
+    color: #ccc;
+}
+
+.back-button {
+    text-decoration: none;
+    color: #fff;
+    background: #222;
+    border: 1px solid rgba(0, 240, 255, 0.4);
+    border-radius: 10px;
+    padding: 10px 14px;
+    white-space: nowrap;
+}
+
+.stock-table-wrapper {
+    overflow-x: auto;
+    background: linear-gradient(145deg, #111, #0c0c0c);
+    border: 1px solid rgba(0, 240, 255, 0.25);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+.stock-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.stock-table th,
+.stock-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #222;
+}
+
+.stock-table th {
+    color: #00f0ff;
+}
+
+.stock-number-input {
+    width: 110px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #1a1a1f;
+    color: #fff;
+}
+
+.save-stock-btn,
+.stock-manage-btn {
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00f0ff, #0077ff);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 14px;
+    transition: 0.2s;
+}
+
+.save-stock-btn:hover,
+.stock-manage-btn:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 12px rgba(0, 240, 255, 0.45);
+}
+
+.selected-stock-row {
+    background: rgba(0, 240, 255, 0.08);
+}
+
+.stock-message {
+    display: none;
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+.stock-message.success {
+    display: block;
+    background: rgba(0, 180, 80, 0.18);
+    color: #63ff9f;
+    border: 1px solid rgba(99, 255, 159, 0.4);
+}
+
+.stock-message.error {
+    display: block;
+    background: rgba(220, 0, 0, 0.18);
+    color: #ff7a7a;
+    border: 1px solid rgba(255, 122, 122, 0.4);
+}
+
+.stock-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.stock-row .stock-status {
+    margin: 0;
+}
+
+.stock-manage-btn {
+    min-width: 150px;
+}
+
+@media (max-width: 700px) {
+    .stock-page-header,
+    .stock-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .stock-manage-btn {
+        width: 100%;
+    }
+}
+
+.stock-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.quick-stock-btn {
+    border: 1px solid rgba(0, 240, 255, 0.35);
+    border-radius: 10px;
+    background: #172033;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 12px;
+}
+
+.quick-stock-btn:hover {
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+}

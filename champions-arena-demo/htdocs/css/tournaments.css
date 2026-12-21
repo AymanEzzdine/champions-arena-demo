@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: white;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: #0b0b0b;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.25);
+}
+
+.navbar h1 {
+    color: #00f0ff;
+    font-size: 26px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #00f0ff;
+}
+/* =========================
+   TOURNAMENTS PAGE
+========================= */
+.tournaments {
+    padding: 40px 20px;
+}
+
+.tournaments h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tournament-card {
+    width: 90%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #111;
+    border: 1px solid rgba(0, 240, 255, 0.25);
+    border-radius: 15px;
+}
+
+.tournament-card h3 {
+    color: #00f0ff;
+}
+
+.tournament-card textarea {
+    width: 100%;
+    min-height: 180px;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    background: #080808;
+    color: white;
+    resize: vertical;
+}
+
+.tournament-card button {
+    margin-top: 15px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00f0ff, #0077ff);
+    cursor: pointer;
+}
+
+.tournament-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.draw-result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #080808;
+    border-radius: 10px;
+}
+
+.draw-result h4 {
+    color: #00f0ff;
+}
+
+.teams-result {
+    margin-top: 25px;
+}
+
+.teams-result h4 {
+    color: #00f0ff;
+}
+
+.teams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.team-card {
+    padding: 18px;
+    background: #080808;
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.team-card h5 {
+    color: #00f0ff;
+    margin-bottom: 10px;
+}
+
+.tournament-card button {
+    color: black;
+    font-weight: bold;
+}
+.team-size-input {
+    width: 120px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    background: #080808;
+    color: white;
+}
+
+.animated-draw-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.spin-box {
+    width: 220px;
+    min-height: 90px;
+    padding: 20px;
+    background: #080808;
+    border: 2px solid #00f0ff;
+    border-radius: 15px;
+    color: #00f0ff;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.25);
+}
+
+.vs-text {
+    font-size: 30px;
+    font-weight: bold;
+    color: #00f0ff;
+}
+
+.spinning {
+    animation: spinPulse 0.18s infinite alternate;
+}
+
+@keyframes spinPulse {
+    from {
+        transform: scale(1) rotate(-2deg);
+        opacity: 0.6;
+    }
+
+    to {
+        transform: scale(1.08) rotate(2deg);
+        opacity: 1;
+    }
+}
+
+.formed-title {
+    color: #00f0ff;
+    margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+    .animated-draw-area {
+        flex-direction: column;
+    }
+
+    .spin-box {
+        width: 100%;
+    }
+}
+.logout-link {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #b30000;
+    color: white !important;
+}

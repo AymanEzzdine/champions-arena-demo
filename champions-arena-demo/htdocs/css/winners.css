@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: #0b0b0b;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.25);
+}
+
+.navbar h1 {
+    color: #00f0ff;
+    font-size: 26px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: #00f0ff;
+}
+
+/* WINNERS */
+.winners {
+    padding: 40px 20px;
+}
+
+.winners h2 {
+    text-align: center;
+    color: #00f0ff;
+    margin-bottom: 30px;
+}
+
+.winner-form {
+    max-width: 1000px;
+    margin: 0 auto 25px auto;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.winner-form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    background: #111;
+    color: white;
+}
+
+.winner-form button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00f0ff, #0077ff);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.winners-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #111;
+}
+
+.winners-table th,
+.winners-table td {
+    padding: 12px;
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    text-align: center;
+}
+
+.winners-table th {
+    color: #00f0ff;
+    background: #080808;
+}
+.logout-link {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #b30000;
+    color: white !important;
+}
